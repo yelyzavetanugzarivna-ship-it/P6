@@ -1,0 +1,98 @@
+/* Фон */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom right, #d7edf5, #c7e3ef);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Контейнер */
+.card {
+    background: #fff;
+    padding: 25px 35px;
+    border-radius: 12px;
+    width: 380px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* Заголовок */
+.card h1 {
+    margin: 0 0 20px;
+    color: #0070d9;
+}
+
+/* Блок вводу */
+.input-group {
+    display: flex;
+    gap: 10px;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Кнопка Add Task */
+.add-btn {
+    background: #0070d9;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.add-btn:hover {
+    background: #005bb3;
+}
+
+/* Список */
+ul {
+    padding: 0;
+    list-style: none;
+    margin-top: 20px;
+}
+
+/* Один елемент */
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Галочка */
+.checkmark {
+    color: green;
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+/* Текст виконаного */
+.completed-text {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Кнопка Remove */
+.remove-btn {
+    background: #ff4747;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.remove-btn:hover {
+    background: #d93a3a;
+}
